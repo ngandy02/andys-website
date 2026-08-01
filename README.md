@@ -6,7 +6,7 @@ A modern, responsive portfolio built with **React**, **Vite**, and **Tailwind CS
 
 ## ✨ Live Demo
 
-🌐 **Main URL**: [https://andys-website-fa2332f36d38.herokuapp.com](https://andys-website-fa2332f36d38.herokuapp.com)
+🌐 **Main URL**: [http://www.andys-website.com/](http://www.andys-website.com/)
 
 ## 🚀 Features
 
